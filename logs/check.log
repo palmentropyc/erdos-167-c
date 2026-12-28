@@ -1,0 +1,11 @@
+(A) 121022 pairs (F, Y), F triangle-free with at most 8 vertices: no violation; bounds (2), (3) hold in 1089 cases
+(A) final inequality: 5306046 pairs (y, average), no violation
+control: K_1 with Y = K_{3,3} (|Y| > |F|) violates the inequality: 9 > 2*3
+(B) 7547 substitutions with |W_i| <= |N_i| and at most 9 vertices, 8287 with a larger module and at most 8 vertices: no violation
+control: one module K_{4,4} with one neighbour violates sum e(W_i) <= 2 nu: 16 > 2*4
+(C) 770 uniform substitutions into graphs with at most 4 vertices: no violation
+control: K_3 with one triangle leaves no edge, and 2*4 + 3 = 11 > 2*nu(K_6) = 8
+(D) 119188 pairs (F, Y), |F| <= 7: no violation; 4712 of them with maximum degree >= |Y|
+(D) final inequality: 4556107 cases, no violation
+control: F = K_4, Y = K_1 does not satisfy the condition, and e(F) + e(Y) = 6 > 2*nu(K_5) = 4
+ALL CHECKS PASSED
