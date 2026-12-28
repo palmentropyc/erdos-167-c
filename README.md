@@ -7,7 +7,12 @@ B. τ ≤ 2ν for every graph obtained from a triangle-free graph H by substitut
 C. If H satisfies the conjecture and all its degrees are odd, then so does every graph obtained by substituting arbitrary graphs with equally many vertices for the vertices of H.
 D. e(F) + e(Y) ≤ 2ν(F ∨ Y), and so τ(F ∨ Y) ≤ 2ν(F ∨ Y), for arbitrary graphs F and Y with y = |Y| ≤ |F| if the maximum degree Δ of F satisfies Δ + 1 ≤ 2y − (4 − 2√2)y²/|F|.
 
-The theorems hold for all numbers of vertices. For large n and ν(G) ≥ γn² with a fixed γ > 0 the inequality τ ≤ 2ν was already known; see `PROOF.md`, section 6.
+The theorems hold for all numbers n of vertices. For parts of these classes τ ≤ 2ν was already known (details in `PROOF.md`, section 6):
+- for large n if ν(G) ≥ γn² with a fixed γ > 0;
+- for every n if 16e(G)² ≥ 3n⁴ (Meng and Liu, github.com/swat22544/tuza-split-graphs), also for the number b(G) of edges to delete to make G bipartite;
+- for n ≥ 1153 if 2e(G) ≥ C(n,2) + 2ν(G) + 1 (Traverso Gianini, doi 10.5281/zenodo.25457087), also for b(G). Because e(F ∨ Y) − ν(F ∨ Y) ≥ |F||Y|, this covers every join with (|F| − |Y|)² < n, for arbitrary F and Y.
+
+An earlier version of this text did not mention the last two.
 
 The conjecture itself stays open.
 
